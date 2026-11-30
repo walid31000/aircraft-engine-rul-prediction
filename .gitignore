@@ -1,0 +1,44 @@
+# Python environments and bytecode
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Operating-system and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*~
+
+# Generated research outputs (regenerated locally; not part of the publication)
+mlruns/
+checkpoints/
+results/
+data/processed/
+
+# NASA C-MAPSS raw data: third-party material, not redistributed by this project.
+# Everything in data/raw/ is ignored except the attribution notice, which must stay tracked.
+data/raw/*
+!data/raw/NOTICE.md
+
+# The bundled PHM08 paper (already covered by the rule above; listed for clarity). Do not commit it.
+data/raw/*.pdf
+
+# Secrets and machine-specific settings
+.env
+.env.*
+*.pem
+*.key
+.claude/settings.local.json
+
+# Temporary and local files
+*.tmp
+*.bak
+*.log
+.cache/
